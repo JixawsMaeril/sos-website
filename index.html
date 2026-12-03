@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save Our Souls (SOS) — Independent Streetwear</title>
+  <meta
+    name="description"
+    content="Save Our Souls (SOS) — Brand showcase, katalog koleksi terpadu, dan pemesanan langsung melalui Instagram."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+
+  <!-- Google Fonts: Anton, Bebas Neue, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Compiled Tailwind CSS & Custom Editorial Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body class="bg-ground text-ink font-body antialiased selection:bg-sos selection:text-ink">
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-sos focus:text-ink focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:rounded-[2px]"
+  >
+    Langsung ke konten utama
+  </a>
+
+  <!-- 1. NAVBAR (FR-01) -->
+  <header class="sticky top-0 z-40 bg-ground/95 backdrop-blur-sm border-b border-subtle">
+    <div class="sos-container h-16 md:h-[72px] lg:h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a
+        href="#home"
+        class="inline-flex items-center gap-3 shrink-0 min-h-[44px] focus-visible:outline-2"
+        aria-label="Save Our Souls — Kembali ke atas"
+      >
+        <img
+          src="assets/icons/icon.svg"
+          alt="Save Our Souls (SOS)"
+          width="127"
+          height="40"
+          class="h-9 md:h-10 w-auto block"
+        />
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-7 lg:gap-9">
+        <a href="#home" class="nav-link text-xs uppercase tracking-[0.14em] font-medium text-muted hover:text-ink py-2" data-nav-link="home">
+          Home
+        </a>
+        <a href="#about" class="nav-link text-xs uppercase tracking-[0.14em] font-medium text-muted hover:text-ink py-2" data-nav-link="about">
+          About
+        </a>
+        <a href="#collection" class="nav-link text-xs uppercase tracking-[0.14em] font-medium text-muted hover:text-ink py-2" data-nav-link="collection">
+          Collection
+        </a>
+      </nav>
+
+      <!-- Desktop Order CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="#order-now" class="btn-sos-primary hidden md:inline-flex text-xs px-5">
+          Order Now
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          type="button"
+          class="relative sos-btn-shine md:hidden inline-flex items-center justify-center w-11 h-11 border border-subtle rounded-[2px] text-ink hover:bg-elevated transition-colors"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Buka menu navigasi"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path id="menu-icon-open" stroke-linecap="square" d="M4 7h16M4 12h16M4 17h16" />
+            <path id="menu-icon-close" class="hidden" stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div
+      id="mobile-menu"
+      class="hidden md:hidden bg-surface border-t border-subtle"
+      aria-label="Menu navigasi mobile"
+    >
+      <nav class="sos-container py-5 flex flex-col gap-1">
+        <a href="#home" class="mobile-nav-link py-3 px-2 text-sm uppercase tracking-[0.14em] font-medium text-ink border-b border-subtle/60">
+          Home
+        </a>
+        <a href="#about" class="mobile-nav-link py-3 px-2 text-sm uppercase tracking-[0.14em] font-medium text-ink border-b border-subtle/60">
+          About
+        </a>
+        <a href="#collection" class="mobile-nav-link py-3 px-2 text-sm uppercase tracking-[0.14em] font-medium text-ink border-b border-subtle/60">
+          Collection
+        </a>
+        <div class="pt-4">
+          <a href="#order-now" class="mobile-nav-link btn-sos-primary w-full">
+            Order Now
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. HERO SECTION (FR-02) -->
+    <section id="home" class="sos-full-section justify-end md:justify-center relative overflow-hidden border-b border-subtle">
+      <!-- Campaign Photography Layer (eager load for LCP) -->
+      <div class="absolute inset-0 z-0">
+        <img
+          src="assets/images/hero/hero.webp"
+          alt="Campaign Save Our Souls menampilkan koleksi drawstring bag edisi IV dan XXIX"
+          class="w-full h-full object-cover object-[72%_center] md:object-center"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <!-- Gradient hitam halus tepat di area kiri belakang teks Save Our Souls -->
+        <div class="hero-scrim absolute inset-0" aria-hidden="true"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="sos-container relative z-10 py-14 md:py-20">
+        <div class="max-w-2xl">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="inline-block w-8 h-[2px] bg-sos" aria-hidden="true"></span>
+            <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-ink">
+              Save Our Souls
+            </span>
+          </div>
+
+          <h1 class="font-display uppercase text-[46px] sm:text-[64px] lg:text-[88px] xl:text-[100px] leading-[0.95] text-ink tracking-tight">
+            SAVE OUR<br />
+            <span class="text-sos">SOULS.</span>
+          </h1>
+
+          <p class="mt-4 text-xs sm:text-sm md:text-[15px] text-ink/80 leading-relaxed max-w-[44ch]">
+            Not made to blend in — graphic streetwear crafted in limited drops.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+            <a href="#collection" class="btn-sos-primary w-full sm:w-auto">
+              Explore Collection
+            </a>
+            <a href="#about" class="btn-sos-secondary w-full sm:w-auto">
+              About Brand
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT US SECTION (FR-03) — Mixed-Dark Editorial Light Contrast -->
+    <section id="about" class="sos-section sos-full-section bg-editorial-light text-light-ink border-b border-subtle/20">
+      <div class="sos-container">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center reveal">
+          <!-- Editorial Visual -->
+          <div class="md:col-span-5 lg:col-span-5">
+            <div class="relative max-w-[400px] lg:max-w-[440px] mx-auto group">
+              <!-- Asymmetric editorial frame & red corner accent -->
+              <div
+                class="hidden sm:block absolute top-3 left-3 -right-3 -bottom-3 border border-light-ink/20 rounded-[2px] pointer-events-none"
+                aria-hidden="true"
+              ></div>
+              <div
+                class="hidden sm:block absolute -top-1.5 -left-1.5 w-6 h-6 border-t-2 border-l-2 border-sos pointer-events-none z-20"
+                aria-hidden="true"
+              ></div>
+
+              <!-- Photo container -->
+              <div class="relative z-10 overflow-hidden bg-surface rounded-[2px] aspect-[4/5] shadow-[0_24px_48px_-14px_rgba(16,17,20,0.42)]">
+                <img
+                  src="assets/images/about/about.webp"
+                  alt="Save Our Souls — Model mengenakan drawstring bag Edisi XXIV dan XXIX"
+                  loading="lazy"
+                  decoding="async"
+                  class="about-editorial-img w-full h-full object-cover object-center"
+                />
+                <div
+                  class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/75 via-black/30 to-transparent"
+                  aria-hidden="true"
+                ></div>
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 px-4 py-3.5 sm:px-5 sm:py-4 flex items-center justify-between text-[10px] sm:text-[11px] uppercase tracking-[0.18em]">
+                  <span class="text-ink/90 font-semibold">SOS // ARCHIVE</span>
+                  <span class="text-sos font-semibold">XXIV &amp; XXIX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brand Introduction -->
+          <div class="md:col-span-7 lg:col-span-7 md:pl-4">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="inline-block w-6 h-[2px] bg-sos" aria-hidden="true"></span>
+              <span class="text-xs font-semibold uppercase tracking-[0.18em] text-light-muted">
+                Brand Profile
+              </span>
+            </div>
+
+            <h2 class="font-heading uppercase text-4xl sm:text-5xl lg:text-[56px] leading-[0.98] text-light-ink">
+              ABOUT SAVE OUR SOULS
+            </h2>
+
+            <div class="mt-6 text-[15px] md:text-base leading-[1.65] text-light-ink/90 max-w-[56ch]">
+              <p>
+                Save Our Souls (SOS) adalah label pakaian independen dengan identitas visual gelap, tipografi tegas bernuansa merah dan putih, serta eksplorasi grafis dalam rilisan bertahap.
+              </p>
+            </div>
+
+            <div class="mt-8">
+              <a href="#collection" class="btn-sos-light focus-light">
+                Lihat Koleksi
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COLLECTION / UNIFIED CATALOG SECTION (FR-04) -->
+    <section id="collection" class="sos-section sos-full-section bg-surface border-b border-subtle overflow-hidden">
+      <div class="sos-container">
+        <div class="text-center mb-6 md:mb-8 reveal">
+          <div class="inline-flex items-center justify-center gap-3 mb-2">
+            <span class="inline-block w-6 h-[2px] bg-sos" aria-hidden="true"></span>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
+              Unified Catalog
+            </span>
+            <span class="inline-block w-6 h-[2px] bg-sos" aria-hidden="true"></span>
+          </div>
+          <h2 class="font-heading uppercase text-4xl sm:text-5xl lg:text-[60px] leading-[0.98] text-ink">
+            COLLECTION
+          </h2>
+        </div>
+
+        <!-- Centered Spotlight Carousel (rendered dynamically by js/catalog.js) -->
+        <div
+          id="catalog-carousel"
+          class="relative max-w-5xl mx-auto reveal"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Koleksi Produk Save Our Souls"
+        >
+          <!-- Left Arrow -->
+          <button
+            id="catalog-prev"
+            type="button"
+            class="catalog-arrow left-0 sm:left-2 lg:left-4"
+            aria-label="Produk sebelumnya"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="square" d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+
+          <!-- Product Stage -->
+          <div id="product-grid" class="catalog-stage w-full overflow-hidden" aria-live="polite">
+            <noscript>
+              <p class="text-sm text-muted border border-subtle p-6 bg-ground text-center">
+                Aktifkan JavaScript untuk menampilkan katalog produk.
+              </p>
+            </noscript>
+          </div>
+
+          <!-- Outer Edge Fades -->
+          <div class="pointer-events-none absolute inset-y-0 left-0 w-10 sm:w-24 bg-gradient-to-r from-surface to-transparent z-30" aria-hidden="true"></div>
+          <div class="pointer-events-none absolute inset-y-0 right-0 w-10 sm:w-24 bg-gradient-to-l from-surface to-transparent z-30" aria-hidden="true"></div>
+
+          <!-- Right Arrow -->
+          <button
+            id="catalog-next"
+            type="button"
+            class="catalog-arrow right-0 sm:right-2 lg:right-4"
+            aria-label="Produk berikutnya"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="square" d="M9 18l6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Edition Slide Indicators -->
+        <div id="catalog-indicators" class="mt-4 md:mt-5 flex items-center justify-center gap-2.5" aria-label="Pilih edisi produk">
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ORDER & CONTACTS + 6. FOOTER (FR-06, FR-07, FR-09, FR-10) -->
+    <div class="sos-full-section justify-between bg-ground">
+      <section id="order-now" class="py-10 md:py-14 flex-1 flex items-center">
+        <div class="sos-container">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center reveal">
+            <div class="lg:col-span-7">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="inline-block w-10 h-[2px] bg-sos" aria-hidden="true"></span>
+                <span class="text-xs sm:text-sm lg:text-base font-semibold uppercase tracking-[0.2em] text-muted">
+                  Direct Ordering &amp; Contacts
+                </span>
+              </div>
+
+              <h2 class="font-heading uppercase text-6xl sm:text-7xl lg:text-[108px] xl:text-[128px] leading-[0.88] text-ink">
+                ORDER &amp;<br />
+                <span class="text-sos">CONTACTS</span>
+              </h2>
+
+              <p class="mt-5 text-base sm:text-lg lg:text-xl text-muted leading-relaxed max-w-[34ch]">
+                Pemesanan dan informasi resmi melalui Instagram SOS.
+              </p>
+
+              <!-- Editorial Metadata Anchor -->
+              <div class="mt-7 pt-5 border-t border-subtle grid grid-cols-2 gap-6 max-w-md">
+                <div>
+                  <p class="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-muted font-semibold mb-1">
+                    Kanal Resmi
+                  </p>
+                  <p class="text-sm sm:text-base font-medium text-ink">
+                    Instagram DM
+                  </p>
+                </div>
+                <div>
+                  <p class="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-muted font-semibold mb-1">
+                    Koleksi
+                  </p>
+                  <p class="text-sm sm:text-base font-medium text-ink">
+                    4 Edisi Arsip
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-6">
+                <a
+                  href="#collection"
+                  class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.16em] font-semibold text-muted hover:text-ink transition-colors py-1"
+                >
+                  <span aria-hidden="true">↑</span>
+                  <span>Lihat Koleksi</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Order Action & QR Box -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end">
+              <div class="relative w-full max-w-[400px] bg-elevated border border-subtle border-t-2 border-t-sos p-7 sm:p-8 rounded-[2px] text-center">
+                <p class="text-[11px] uppercase tracking-[0.2em] text-muted font-semibold mb-2">
+                  Official Channel
+                </p>
+                <h3 class="font-heading text-3xl sm:text-4xl lg:text-[42px] leading-none text-ink tracking-wider">
+                  MULAI PEMESANAN
+                </h3>
+                <p class="mt-2.5 text-xs sm:text-sm text-muted">
+                  Scan QR atau klik tautan Instagram di bawah.
+                </p>
+
+                <!-- QR & Link IG sejajar dengan lebar identik -->
+                <div class="mt-6 w-[250px] sm:w-[276px] mx-auto flex flex-col items-stretch gap-3">
+                  <div class="w-full aspect-square bg-editorial-light p-3 rounded-[2px] border border-subtle">
+                    <img
+                      src="assets/images/contacts/qr.webp"
+                      alt="QR Code Instagram resmi Save Our Souls"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-full h-full object-contain block mix-blend-multiply"
+                    />
+                  </div>
+
+                  <a
+                    id="order-ig-general"
+                    href="#order-now"
+                    class="btn-instagram-editorial w-full min-h-[50px] text-xs sm:text-[13px]"
+                    style="display: flex; width: 100%; box-sizing: border-box; padding-inline: 0.75rem;"
+                    data-order-channel="instagram"
+                  >
+                    <svg class="w-4 h-4 shrink-0 channel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                      <circle cx="12" cy="12" r="4.2" />
+                      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                    <span id="order-ig-label" class="normal-case tracking-wide whitespace-nowrap">@____________________sos</span>
+                  </a>
+                </div>
+
+                <p id="order-config-notice" class="hidden mt-4 text-xs text-muted border-t border-subtle pt-4 leading-relaxed">
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer id="footer" class="bg-ground border-t border-subtle py-8 md:py-10">
+        <div class="sos-container">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-subtle">
+            <div>
+              <img
+                src="assets/icons/icon.svg"
+                alt="Save Our Souls"
+                width="127"
+                height="40"
+                class="h-9 md:h-10 w-auto block"
+              />
+            </div>
+
+            <nav aria-label="Navigasi footer" class="flex flex-wrap gap-x-6 gap-y-3 text-xs uppercase tracking-[0.14em] text-muted">
+              <a href="#home" class="hover:text-ink transition-colors py-1">Home</a>
+              <a href="#about" class="hover:text-ink transition-colors py-1">About</a>
+              <a href="#collection" class="hover:text-ink transition-colors py-1">Collection</a>
+              <a href="#order-now" class="hover:text-ink transition-colors py-1">Order &amp; Contacts</a>
+            </nav>
+
+            <div id="footer-social-links" class="flex flex-wrap items-center gap-4 text-xs uppercase tracking-[0.14em]">
+              <!-- Populated from js/config.js -->
+            </div>
+          </div>
+
+          <div class="pt-5 text-xs text-muted">
+            <p>&copy; <span id="current-year">2026</span> Save Our Souls (SOS). All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- PRODUCT DETAIL MODAL (FR-05) -->
+  <div
+    id="product-modal"
+    class="sos-modal-backdrop hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-product-title"
+  >
+    <div
+      id="product-modal-panel"
+      class="sos-modal-panel relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-surface border border-subtle rounded-[2px] shadow-2xl"
+    >
+      <!-- Close Button -->
+      <button
+        id="modal-close-btn"
+        type="button"
+        class="sos-btn-shine sticky top-3 float-right mr-3 mt-3 md:absolute md:top-4 md:right-4 md:m-0 z-20 inline-flex items-center justify-center w-11 h-11 bg-ground/90 border border-subtle text-ink hover:bg-sos hover:border-sos rounded-[2px] transition-colors"
+        aria-label="Tutup detail produk"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <div class="grid grid-cols-1 md:grid-cols-12">
+        <!-- Left: Product Image & Gallery Switcher -->
+        <div class="md:col-span-6 bg-surface border-b md:border-b-0 md:border-r border-subtle p-4 sm:p-6 flex flex-col gap-3">
+          <div class="relative aspect-square w-full overflow-hidden bg-elevated border border-subtle rounded-[2px]">
+            <img
+              id="modal-main-image"
+              src=""
+              alt=""
+              class="w-full h-full object-contain p-4 sm:p-6"
+            />
+          </div>
+          <div id="modal-thumbnails" class="hidden flex items-center gap-2 overflow-x-auto pt-1" aria-label="Galeri gambar produk">
+          </div>
+        </div>
+
+        <!-- Right: Product Info & Ordering Actions -->
+        <div class="md:col-span-6 p-5 sm:p-7 md:p-8 flex flex-col justify-between gap-6">
+          <div>
+            <!-- Metadata Badges -->
+            <div id="modal-badges" class="flex flex-wrap items-center gap-2 mb-3"></div>
+
+            <h2 id="modal-product-title" class="font-heading uppercase text-3xl sm:text-4xl leading-none text-ink">
+            </h2>
+
+            <p id="modal-product-price" class="mt-3 text-xl sm:text-2xl font-semibold text-ink tracking-tight">
+            </p>
+
+            <p id="modal-product-description" class="mt-4 text-sm sm:text-[15px] text-muted leading-relaxed">
+            </p>
+
+            <!-- Optional Size Options -->
+            <div id="modal-sizes-wrapper" class="hidden mt-6 pt-5 border-t border-subtle">
+              <p class="text-[11px] uppercase tracking-[0.16em] text-muted font-semibold mb-2.5">
+                Pilih Ukuran
+              </p>
+              <div id="modal-size-options" class="flex flex-wrap gap-2" role="radiogroup" aria-label="Pilihan ukuran">
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Now Action (diarahkan ke section Order & Contact) -->
+          <div class="pt-5 border-t border-subtle flex flex-col gap-3">
+            <a
+              id="modal-order-now"
+              href="#order-now"
+              class="btn-sos-primary w-full"
+            >
+              Order Now
+            </a>
+            <p id="modal-order-notice" class="hidden text-xs text-muted leading-relaxed pt-1"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/ordering.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

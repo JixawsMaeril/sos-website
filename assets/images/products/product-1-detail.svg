@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none" role="img" aria-label="Placeholder foto produk 01 detail grafis">
+  <rect width="800" height="800" fill="#101114"/>
+  <rect x="32" y="32" width="736" height="736" fill="#1B1C20" stroke="#38393E" stroke-width="1.5"/>
+  <circle cx="400" cy="360" r="155" stroke="#D90012" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="400" y="352" text-anchor="middle" fill="#F4F3F0" font-family="Impact, Arial Black, sans-serif" font-size="34" letter-spacing="3">DETAIL VIEW</text>
+  <text x="400" y="388" text-anchor="middle" fill="#99999F" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">GRAPHIC &amp; FABRIC SAMPLE</text>
+  <text x="400" y="640" text-anchor="middle" fill="#D90012" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">DEVELOPMENT PLACEHOLDER (1:1)</text>
+  <text x="400" y="670" text-anchor="middle" fill="#99999F" font-family="Arial, sans-serif" font-size="12">assets/images/products/product-1-detail.svg</text>
+</svg>

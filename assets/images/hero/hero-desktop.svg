@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" role="img" aria-label="Placeholder foto campaign hero desktop">
+  <defs>
+    <radialGradient id="heroGlow" cx="68%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#D90012" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#292A2F" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#101114" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="gridPattern" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#38393E" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#101114"/>
+  <rect width="1600" height="900" fill="url(#gridPattern)"/>
+  <rect width="1600" height="900" fill="url(#heroGlow)"/>
+  <rect x="860" y="96" width="620" height="708" fill="#1B1C20" stroke="#38393E" stroke-width="1.5"/>
+  <line x1="860" y1="96" x2="1480" y2="804" stroke="#38393E" stroke-width="1" stroke-dasharray="6 6"/>
+  <line x1="1480" y1="96" x2="860" y2="804" stroke="#38393E" stroke-width="1" stroke-dasharray="6 6"/>
+  <rect x="1030" y="370" width="280" height="160" fill="#101114" stroke="#D90012" stroke-width="1.5"/>
+  <text x="1170" y="438" text-anchor="middle" fill="#F4F3F0" font-family="Arial Black, Impact, sans-serif" font-size="28" letter-spacing="4">HERO CAMPAIGN</text>
+  <text x="1170" y="472" text-anchor="middle" fill="#D90012" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">DEVELOPMENT PLACEHOLDER (16:9)</text>
+  <text x="1170" y="502" text-anchor="middle" fill="#99999F" font-family="Arial, sans-serif" font-size="12" letter-spacing="1">assets/images/hero/hero-desktop.svg</text>
+</svg>

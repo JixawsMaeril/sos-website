@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ground: #101114;
+  --color-surface: #1B1C20;
+  --color-elevated: #292A2F;
+  --color-sos: #D90012;
+  --color-ink: #F4F3F0;
+  --color-muted: #99999F;
+  --color-subtle: #38393E;
+  --color-editorial-light: #F0EFEC;
+  --color-light-ink: #101114;
+  --color-light-muted: #55565B;
+
+  --font-display: "Anton", Impact, sans-serif;
+  --font-heading: "Bebas Neue", "Arial Narrow", sans-serif;
+  --font-body: "Inter", Arial, sans-serif;
+}

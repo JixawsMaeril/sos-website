@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" fill="none" role="img" aria-label="Placeholder foto editorial 01">
+  <rect width="900" height="1125" fill="#1B1C20"/>
+  <rect x="36" y="36" width="828" height="1053" stroke="#38393E" stroke-width="1.5"/>
+  <rect x="0" y="740" width="900" height="18" fill="#D90012" fill-opacity="0.75"/>
+  <text x="450" y="510" text-anchor="middle" fill="#F4F3F0" font-family="Impact, Arial Black, sans-serif" font-size="44" letter-spacing="4">EDITORIAL 01</text>
+  <text x="450" y="556" text-anchor="middle" fill="#D90012" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">DEVELOPMENT PLACEHOLDER (4:5)</text>
+  <text x="450" y="592" text-anchor="middle" fill="#99999F" font-family="Arial, sans-serif" font-size="13">assets/images/editorial/editorial-1.svg</text>
+</svg>
